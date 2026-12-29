@@ -35,12 +35,22 @@ section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 
 footer{padding:24px 0;color:#77758d;font-size:.84rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:850px){.hero-grid,.about-grid{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.navlinks{display:none}.hero{padding:70px 0}}
 @media(max-width:460px){.grid4{grid-template-columns:1fr}.nav{min-height:64px}.hero-card{padding:22px}section{padding:58px 0}}
+
+.gallery{background:#fff}
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.gallery-card{background:#f7f6fc;border:1px solid #ebe9f4;border-radius:22px;padding:14px;overflow:hidden}
+.gallery-card img{display:block;width:100%;height:auto;border-radius:14px}
+.gallery-card h3{margin:14px 8px 4px}
+.gallery-card p{margin:0 8px 10px;color:var(--muted);font-size:.92rem}
+.gallery-note{margin:18px auto 0;text-align:center;color:var(--muted);font-size:.85rem;max-width:760px}
+@media(max-width:700px){.gallery-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
 <a class="brand" href="#">M77 <span>AI STUDIO</span></a>
-<div class="navlinks"><a href="#services" data-en="Services" data-zh="服务项目">Services</a><a href="#packages" data-en="Packages" data-zh="服务配套">Packages</a><a href="#about" data-en="About" data-zh="关于我们">About</a><a href="#contact" data-en="Contact" data-zh="联系我们">Contact</a></div>
+<div class="navlinks"><a href="#services" data-en="Services" data-zh="服务项目">Services</a><a href="#packages" data-en="Packages" data-zh="服务配套">Packages</a><a href="#gallery" data-en="Portfolio" data-zh="作品展示">Portfolio</a><a href="#about" data-en="About" data-zh="关于我们">About</a><a href="#contact" data-en="Contact" data-zh="联系我们">Contact</a></div>
 <div class="navright"><button class="lang" id="langBtn" type="button">中文</button><a class="btn primary" href="#contact" data-en="Get Started" data-zh="立即咨询">Get Started</a></div>
 </nav></div></header>
 <main>
@@ -65,8 +75,32 @@ footer{padding:24px 0;color:#77758d;font-size:.84rem}.foot{display:flex;justify-
 <article class="package"><div class="name">Monthly</div><div class="price">RM299<span style="font-size:.9rem"> / <span data-en="month" data-zh="月">month</span></span></div><p data-en="Ongoing monthly support for your business." data-zh="为企业提供持续性的每月支持。">Ongoing monthly support for your business.</p><a class="btn" href="#contact" data-en="Enquire Now" data-zh="立即询问">Enquire Now</a></article>
 </div><p class="note" data-en="Package scope and deliverables will be confirmed with M77 before ordering." data-zh="各配套的具体内容与交付项目，将在下单前由 M77 与您确认。">Package scope and deliverables will be confirmed with M77 before ordering.</p>
 </div></section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker" data-en="Selected Work" data-zh="精选作品">Selected Work</div>
+      <h2 data-en="Creative ideas for fashion and food businesses" data-zh="为服装与餐饮商家打造创意宣传">Creative ideas for fashion and food businesses</h2>
+      <p data-en="A look at the promotional styles M77 can create for different businesses." data-zh="看看 M77 如何为不同类型的商家制作宣传设计。">A look at the promotional styles M77 can create for different businesses.</p>
+    </div>
+    <div class="gallery-grid">
+      <article class="gallery-card">
+        <img src="M77 AI Studio Fashion & Food Showcase.png" alt="M77 AI Studio fashion and restaurant promotional design showcase">
+        <h3 data-en="Fashion & Restaurant Branding" data-zh="服装与餐厅品牌宣传">Fashion & Restaurant Branding</h3>
+        <p data-en="Promotional concepts for retail and food businesses." data-zh="适用于服装零售与餐饮商家的宣传设计概念。">Promotional concepts for retail and food businesses.</p>
+      </article>
+      <article class="gallery-card">
+        <img src="Fashion and Restaurant Promotions Collage.png" alt="Six sample fashion and restaurant promotional poster designs">
+        <h3 data-en="Social Media Ad Designs" data-zh="社交媒体广告设计">Social Media Ad Designs</h3>
+        <p data-en="Sample layouts for new arrivals, sales, set lunches and special dining promotions." data-zh="展示新品上架、促销、午餐套餐与餐饮主题活动的设计样式。">Sample layouts for new arrivals, sales, set lunches and special dining promotions.</p>
+      </article>
+    </div>
+    <p class="gallery-note" data-en="These are creative samples for demonstration. Names, prices, offers and business details shown in the artwork are illustrative and should be replaced with the client's actual information." data-zh="以上为创意示范作品。图片中的商家名称、价格、优惠及业务资料仅供展示，正式制作时会替换为客户的真实资料。">These are creative samples for demonstration. Names, prices, offers and business details shown in the artwork are illustrative and should be replaced with the client's actual information.</p>
+  </div>
+</section>
+
 <section id="about"><div class="wrap about-grid"><div><div class="kicker" data-en="About M77" data-zh="关于 M77">About M77</div><h2 data-en="Creative ideas. Practical results." data-zh="创意想法，实用成果。">Creative ideas. Practical results.</h2><p style="color:var(--muted)" data-en="M77 AI Studio supports small businesses with accessible AI-assisted marketing and digital content services. Our goal is to make professional-looking promotion easier to access." data-zh="M77 AI Studio 以容易取得的 AI 辅助营销与数码内容服务，支持中小企业。我们的目标是让专业宣传变得更简单、更容易实现。">M77 AI Studio supports small businesses with accessible AI-assisted marketing and digital content services. Our goal is to make professional-looking promotion easier to access.</p></div><div class="about-panel"><h3 data-en="Why work with M77?" data-zh="为什么选择 M77？">Why work with M77?</h3><div class="points"><div class="point"><span class="tick">✓</span><span data-en="Affordable options for small businesses" data-zh="为中小企业提供实惠选择">Affordable options for small businesses</span></div><div class="point"><span class="tick">✓</span><span data-en="AI-assisted creative workflow" data-zh="AI 辅助创意制作流程">AI-assisted creative workflow</span></div><div class="point"><span class="tick">✓</span><span data-en="Friendly and practical support" data-zh="友善且实用的服务支持">Friendly and practical support</span></div></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="kicker" style="color:#cfc4ff" data-en="Let's Talk" data-zh="欢迎联系">Let's Talk</div><h2 data-en="Ready to grow with M77?" data-zh="准备好与 M77 一起成长了吗？">Ready to grow with M77?</h2><p data-en="Tell us about your business and the support you need. Chat with M77 on WhatsApp." data-zh="告诉我们您的业务与所需服务，欢迎通过 WhatsApp 联系 M77。">Tell us about your business and the support you need. Chat with M77 on WhatsApp.</p><a class="btn" href="https://wa.me/601121038094" target="_blank" rel="noopener" data-en="Chat with M77 on WhatsApp · 011-2103 8094" data-zh="通过 WhatsApp 联系 M77 · 011-2103 8094">Chat with M77 on WhatsApp · 011-2103 8094</a><p style="margin:18px auto 8px" data-en="Or email us:" data-zh="或发送电子邮件：">Or email us:</p><a href="mailto:m77aistudio77@gmail.com" style="color:#fff;text-decoration:underline;font-weight:700">m77aistudio77@gmail.com</a></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="kicker" style="color:#cfc4ff" data-en="Let's Talk" data-zh="欢迎联系">Let's Talk</div><h2 data-en="Ready to grow with M77?" data-zh="准备好与 M77 一起成长了吗？">Ready to grow with M77?</h2><p data-en="Tell us about your business and the support you need. Contact M77 directly on WhatsApp or email." data-zh="告诉我们您的业务与所需服务。您可以通过 WhatsApp 或电子邮件直接联系 M77。">Tell us about your business and the support you need. Contact M77 directly on WhatsApp or email.</p><div class="hero-actions" style="justify-content:center"><a class="btn" href="https://wa.me/601121038094" target="_blank" rel="noopener">WhatsApp: 011 2103 8094</a><a class="btn" href="mailto:m77aistudio77@gmail.com">Email: m77aistudio77@gmail.com</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> M77 AI Studio. <span data-en="All rights reserved." data-zh="版权所有。">All rights reserved.</span></span><span data-en="Create • Design • Grow" data-zh="创作 • 设计 • 成长">Create • Design • Grow</span></div></footer>
 <script>
